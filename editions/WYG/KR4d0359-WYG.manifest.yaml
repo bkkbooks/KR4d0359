@@ -24,10 +24,10 @@ assets:
   - {seq: 4, filename: KR4d0359_004-WYG.yaml, hash: 'sha256:0b9ffa49b24555e0dbf83f9e2d40480b17f39abeaa4da02e6195614355ba8c05'}
   - {seq: 5, filename: KR4d0359_005-WYG.yaml, hash: 'sha256:14732275562de0c17a4eb87f196469dfd0308b14043eee684eb60d9e0da019ea'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4d0359_000-WYG.markers.yaml, hash: 'sha256:c252c4a03503dba9d68421c443373c3f68cc73ef815cf232c6970d752781d6ee'}
-  - {seq: 1, role: markers, filename: assets/KR4d0359_001-WYG.markers.yaml, hash: 'sha256:1869dcd63e6decc4c283b8043fdc4196a618ab835c910c3ba4ec17aa6f48ec17'}
-  - {seq: 2, role: markers, filename: assets/KR4d0359_002-WYG.markers.yaml, hash: 'sha256:cc2d0477c6efd06debbea43db7e677ef8312ed8e8b64c2415b8e54562f3e14b6'}
-  - {seq: 3, role: markers, filename: assets/KR4d0359_003-WYG.markers.yaml, hash: 'sha256:f5b4ba9d342c0001661e3f76b760710882ba109dd80dbe4fa50c1a644d00019f'}
+  - {seq: 0, role: markers, filename: assets/KR4d0359_000-WYG.markers.yaml, hash: 'sha256:5cf2026898f4864d819953895faa084575432d656fefbcc2954fca9c91f94feb'}
+  - {seq: 1, role: markers, filename: assets/KR4d0359_001-WYG.markers.yaml, hash: 'sha256:e258c0b577b0db5dba0130c2fe98d581dbc1ba432e21de8947d6c9be4d3f5984'}
+  - {seq: 2, role: markers, filename: assets/KR4d0359_002-WYG.markers.yaml, hash: 'sha256:2ae2c5de8fa38f9e0d1ead7630a6b46089daeb0027f048401822649859b6c499'}
+  - {seq: 3, role: markers, filename: assets/KR4d0359_003-WYG.markers.yaml, hash: 'sha256:be57011bf3c7dd8e8e93e8e17c3c76c76ba8e15227485e84d060d6d200619653'}
   - {seq: 4, role: markers, filename: assets/KR4d0359_004-WYG.markers.yaml, hash: 'sha256:5bf52c84895fada3c05c8f499a97683c4b830593b7acaedd4292ae19496d960d'}
   - {seq: 5, role: markers, filename: assets/KR4d0359_005-WYG.markers.yaml, hash: 'sha256:dddf74ff05222a515055a68788ae66c0714e0baf8f1c2b2bc80b9d34f5c22afe'}
 table_of_contents:
@@ -91,4 +91,4 @@ table_of_contents:
   label: 卷五
   type: section
   level: 1
-hash: sha256:1921ad4b84e4c91eae3122b3b97965226a32cd6a74a654947b5b1e1a1738d75b
+hash: sha256:08afff057350e7fecda649c057d0cfea61014e34864124b4c8536ad5bc282432
